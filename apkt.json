@@ -1,0 +1,22 @@
+{
+  "User": [
+    {
+      "NO": 1,
+      "USER": "panji.setiyono"
+    },
+    {
+      "NO": 2,
+      "USER": "eni.farhatun"
+    }
+  ],
+  "Posko": [
+    {
+      "Posko": "Wonogiri",
+      "Kode": 52060
+    },
+    {
+      "Posko": "Atisrono",
+      "Kode": 52061
+    }
+  ]
+}
