@@ -1,12 +1,12 @@
 {
-  "User": [
+  "User-apkt": [
     {
-      "NO": 1,
-      "USER": "panji.setiyono"
+      "No": 1,
+      "User": "panji.setiyono"
     },
     {
-      "NO": 2,
-      "USER": "eni.farhatun"
+      "No": 2,
+      "User": "eni.farhatun"
     }
   ],
   "Posko": [
@@ -15,7 +15,7 @@
       "Kode": 52060
     },
     {
-      "Posko": "Atisrono",
+      "Posko": "jatisrono",
       "Kode": 52061
     }
   ]
